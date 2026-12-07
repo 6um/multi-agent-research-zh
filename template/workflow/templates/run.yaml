@@ -1,0 +1,44 @@
+# 每次尝试一份，放在 experiments/E-XXX-slug/runs/RNNN/run.yaml
+experiment_id: null
+task_ids: []
+run_id: null
+kind: null  # smoke | formal | eval
+status: planned  # planned | queued | running | done | failed | excluded
+retry_of: null
+parent_run: null  # 评测运行指向对应的训练运行
+# 代码与协议
+git_commit: null
+git_dirty: false  # 为 true 时禁止正式运行
+protocol_version: null
+lockfile: null  # 例如 uv.lock 路径及其 commit
+# 数据
+dataset_manifest: null
+split_version: null
+split_sha256: null
+# 模型与推理
+model_revision: null
+processor_revision: null
+prompt_template: null  # 路径与版本
+decoding: {}  # temperature, top_p, max_new_tokens, num_beams 等
+seed: null
+effective_config: null
+# 评测
+eval_script: null  # 路径与 commit
+output_parser: null  # 结构化输出解析器路径与 commit
+predictions_uri: null
+predictions_sha256: null
+metrics_file: metrics.json
+# 环境与作业
+command_file: command.sh
+environment_file: environment.txt
+hardware: null
+job_id: null
+resume_check: null  # 查询作业状态的命令
+started_at: null
+ended_at: null
+duration_seconds: null
+log_uri: null
+checkpoint_uri: null
+artifacts: []
+failure_reason: null
+summary_file: summary.md

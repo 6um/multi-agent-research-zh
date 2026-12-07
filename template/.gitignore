@@ -1,0 +1,57 @@
+# 本地系统与工具
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.venv/
+venv/
+.claude/settings.local.json
+.worktrees/
+# 每个工作树本地的上下文检查点，不入库
+/TASK_STATE.md
+
+# 凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.*
+.aws/
+
+# 数据、生成产物与模型权重
+/data/raw/
+/data/interim/
+/data/processed/
+/outputs/
+checkpoints/
+wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+pytorch_model*.bin
+*.log
+slurm-*.out
+
+# 常见大型数组
+*.npy
+*.npz
+*.h5
+*.zarr
+
+# 可选：按领域取消注释，例如栅格与点云
+# *.[tT][iI][fF]
+# *.[tT][iI][fF][fF]
+# *.las
+# *.laz
+# !/thesis/figures/**/*.[tT][iI][fF]
